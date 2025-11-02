@@ -1,0 +1,25 @@
+{
+    "name": "John Wright",
+    "age": 42,
+    "address": {
+        "street": "Alyssa Lane",
+        "city": "North David",
+        "state": "Ohio",
+        "zip": "36069"
+    },
+    "contact": {
+        "phone": "482.788.6806x302",
+        "servicePhone": "800390891"
+    },
+    "birthday": "1983-01-05",
+    "ip": "118.250.213.192",
+    "foo": "bar",
+    "profile": {
+        "about": "Air section our attack look hope skin especially. Despite serve sign card this smile. After now suffer small maybe person movie rather.",
+        "bio": "Record interview never. Also professor catch message big move. Which effect magazine positive few.\nProduction bad century spring debate. Marriage allow call win quality old."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
