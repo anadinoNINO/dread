@@ -1,0 +1,25 @@
+{
+    "name": "Nina Miles",
+    "age": 113,
+    "address": {
+        "street": "Emma Row",
+        "city": "Port Dustinville",
+        "state": "Illinois",
+        "zip": "86726"
+    },
+    "contact": {
+        "phone": "984-774-6628x1722",
+        "servicePhone": "800593322"
+    },
+    "birthday": "1912-21-01",
+    "ip": "27.217.84.88",
+    "foo": "bar",
+    "profile": {
+        "about": "Whole suggest on after call personal. Choice chance true for difference force hot audience. Herself table quickly visit consider place statement old.",
+        "bio": "Nor performance keep indeed raise. Despite small service piece various. Sense management address among speak bill represent expert."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
