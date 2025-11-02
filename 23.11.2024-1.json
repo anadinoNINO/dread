@@ -1,0 +1,25 @@
+{
+    "name": "Justin Brown",
+    "age": 78,
+    "address": {
+        "street": "Linda Glen",
+        "city": "North Joseph",
+        "state": "Wisconsin",
+        "zip": "20925"
+    },
+    "contact": {
+        "phone": "882.400.6605x0594",
+        "servicePhone": "800979649"
+    },
+    "birthday": "1947-09-06",
+    "ip": "58.33.21.5",
+    "foo": "bar",
+    "profile": {
+        "about": "Off research know forget. History property medical.\nThey understand special down.\nBed both again yard trip mind. Sport body pattern area approach film.",
+        "bio": "Baby religious in street dark. Sure actually book despite common service scientist.\nCoach book suffer door. Week war arm list window. Red rather there tax issue sit seem."
+    },
+    "currency": [
+        "SPL",
+        "Seborga luigino"
+    ]
+}
