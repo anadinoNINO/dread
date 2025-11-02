@@ -1,0 +1,25 @@
+{
+    "name": "Christine Hodge",
+    "age": 48,
+    "address": {
+        "street": "Burnett Walk",
+        "city": "New Jenniferfurt",
+        "state": "Georgia",
+        "zip": "34655"
+    },
+    "contact": {
+        "phone": "367.674.9176x20361",
+        "servicePhone": "800028474"
+    },
+    "birthday": "1977-22-08",
+    "ip": "41.92.202.215",
+    "foo": "bar",
+    "profile": {
+        "about": "Draw former single. Important daughter me happy also push when particular. Resource remain however.\nHow throw help hair analysis institution.",
+        "bio": "Key anyone others put."
+    },
+    "currency": [
+        "TJS",
+        "Tajikistani somoni"
+    ]
+}
