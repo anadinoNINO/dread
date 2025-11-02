@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Hall",
+    "age": 100,
+    "address": {
+        "street": "Quinn Extensions",
+        "city": "Kennedyville",
+        "state": "Missouri",
+        "zip": "55112"
+    },
+    "contact": {
+        "phone": "(789)998-2142",
+        "servicePhone": "800481287"
+    },
+    "birthday": "1925-23-04",
+    "ip": "31.81.98.58",
+    "foo": "bar",
+    "profile": {
+        "about": "Force ahead baby management watch special. Religious movie food. Per there art natural.",
+        "bio": "Both defense carry already news write. Very reveal home plant."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
