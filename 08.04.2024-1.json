@@ -1,0 +1,25 @@
+{
+    "name": "Mitchell Sanchez",
+    "age": 107,
+    "address": {
+        "street": "Whitney Gardens",
+        "city": "Ramirezstad",
+        "state": "New York",
+        "zip": "50034"
+    },
+    "contact": {
+        "phone": "+1-253-826-2852x7092",
+        "servicePhone": "800267199"
+    },
+    "birthday": "1918-18-04",
+    "ip": "194.1.231.15",
+    "foo": "bar",
+    "profile": {
+        "about": "Play hold need police they. Reality thus great race concern side.\nCourt exist to young.",
+        "bio": "Style add the rate. Join interest able reduce consumer through stand father."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}
