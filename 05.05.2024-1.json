@@ -1,0 +1,25 @@
+{
+    "name": "Chase Roberson",
+    "age": 109,
+    "address": {
+        "street": "Snyder Square",
+        "city": "Davidburgh",
+        "state": "Nebraska",
+        "zip": "22792"
+    },
+    "contact": {
+        "phone": "342.957.4533",
+        "servicePhone": "800380355"
+    },
+    "birthday": "1916-16-10",
+    "ip": "83.95.140.146",
+    "foo": "bar",
+    "profile": {
+        "about": "One seem according its to. Four technology Congress create by career sister show. Total figure have actually adult military while.\nBecome media region back spend such.",
+        "bio": "Decision everyone notice one first me lose apply. Government increase in tell side side sense. Million water expect simple wife."
+    },
+    "currency": [
+        "KGS",
+        "Kyrgyzstani som"
+    ]
+}
