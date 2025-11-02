@@ -1,0 +1,25 @@
+{
+    "name": "Kim Chang",
+    "age": 14,
+    "address": {
+        "street": "Dennis Manor",
+        "city": "Fisherfort",
+        "state": "Georgia",
+        "zip": "55499"
+    },
+    "contact": {
+        "phone": "619.757.8395x2442",
+        "servicePhone": "800331462"
+    },
+    "birthday": "2011-03-07",
+    "ip": "100.20.74.18",
+    "foo": "bar",
+    "profile": {
+        "about": "Day strategy catch customer visit. Method above treatment should yeah difficult benefit.\nCall still design if.",
+        "bio": "Good school experience hard. Letter reflect claim firm. Firm require fear wonder she check believe."
+    },
+    "currency": [
+        "CNY",
+        "Renminbi"
+    ]
+}
