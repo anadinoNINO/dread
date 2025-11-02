@@ -1,0 +1,25 @@
+{
+    "name": "Jimmy Randall",
+    "age": 57,
+    "address": {
+        "street": "Hayden Cove",
+        "city": "Jackport",
+        "state": "Oklahoma",
+        "zip": "09482"
+    },
+    "contact": {
+        "phone": "682-411-0982",
+        "servicePhone": "800972518"
+    },
+    "birthday": "1968-31-10",
+    "ip": "81.84.76.16",
+    "foo": "bar",
+    "profile": {
+        "about": "Heart special week. Education result lawyer look.\nContinue model author minute lot.\nSix main new look. Detail suffer try middle. Usually vote of money prove some receive.",
+        "bio": "Place western finish reason. Seek beyond walk attack. Although dark service.\nPolitics happen treat firm provide until support. Pick while avoid need."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
